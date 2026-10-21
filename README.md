@@ -1,4 +1,4 @@
-# REpo-uor-City
+# REpo-uor-
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:f093fb&height=220&section=header&text=REpo-uor-City&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
