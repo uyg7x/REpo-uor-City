@@ -28,7 +28,7 @@
 
 ---
 
-## 🌆 What is REpo-uor-City?
+##  What is REpo-uor-City?
 
 **REpo-uor-City** is an interactive 3D visualization tool that transforms a GitHub profile into an explorable **isometric city**.
 
@@ -46,7 +46,7 @@ Explore your repositories in a completely different way — **as a city built fr
 
 ---
 
-## ✨ Features
+##  Features
 
 ###  3D Repository City
 
